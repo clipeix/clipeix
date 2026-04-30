@@ -1,16 +1,19 @@
-## Hi there 👋
+```js
+console.log(`Hi, I'm pytols.dev...`)
+```
+<p align="center">
+  <img src="banner.png" />
+</p>
 
-<!--
-**clipeix/clipeix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 📁 Projects
+- 👾 [Avril-bot-for-Discordjs](https://github.com/pyt0ls/avril-bot.git)
+---
+## 🧠 My Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,react,php,html,css,java,cpp,nextjs,nodejs,mongodb,mysql&perline=6" />
+  </a>
+</p>
