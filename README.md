@@ -2,7 +2,7 @@
 console.log(`Hi, I'm pytols.dev...`)
 ```
 <p align="center">
-  <img src="banner.png" />
+  <img src="banner.gif" />
 </p>
 
 ---
